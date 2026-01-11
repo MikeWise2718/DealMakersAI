@@ -1,0 +1,4 @@
+- We want to generate some game ideas
+- THe idea is AI agents playing against each other with negotioan strategies
+- These basic negotiaton strategies should be somehow influnced by the human player, perhaps over parameters, perhaps otherwise
+- Su
